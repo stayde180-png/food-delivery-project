@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Beef Burger",
+        "price": "$200",
+        "image": "https://png.pngtree.com/png-vector/20241106/ourmid/pngtree-fresh-beef-burger-isolated-on-transparent-background-png-image_14124527.png"
+    },   
+    {
+        "id": 2,
+        "name": "Veggie Pizza",
+        "price": "$10.99",
+        "image": "https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-authentic-italian-pizza-with-cheese-and-fresh-vegetable-toppings-png-image_14714611.png"
+    },
+     {
+        "id": 3,
+        "name": "Fried Chicken",
+        "price": "$13.45",
+        "image": "https://png.pngtree.com/png-vector/20240715/ourmid/pngtree-hyperrealistic-delicius-spicy-grilled-chicken-wings-dish-png-image_13004185.png"
+    },
+    {
+        "id": 4,
+        "name": "Chicken Roll",
+        "price": "$7.50",
+        "image": "https://static.vecteezy.com/system/resources/thumbnails/058/323/456/small/delicious-tortilla-wraps-isolated-on-transparent-background-png.png"
+    },
+     {
+        "id": 5,
+        "name": "Sub Sandwich",
+        "price": "$6.99",
+        "image": "https://png.pngtree.com/png-clipart/20240812/original/pngtree-classic-sub-sandwich-png-image_15761614.png"
+    },
+     {
+        "id": 6,
+        "name": "Lasagna",
+        "price": "$16.45",
+        "image": "https://static.vecteezy.com/system/resources/previews/054/967/975/non_2x/homemade-lasagna-served-on-plate-with-garlic-bread-png.png"
+    },
+     {
+        "id": 7,
+        "name": "Spaghetii",
+        "price": "$7.65",
+        "image": "https://png.pngtree.com/png-vector/20240705/ourmid/pngtree-italian-pasta-dinner-graphic-clipart-png-image_12962496.png"
+    },
+    {
+        "id": 8,
+        "name": "Spring Roll",
+        "price": "$9.31",
+        "image": "https://png.pngtree.com/png-vector/20250408/ourmid/pngtree-delicious-golden-fried-spring-rolls-png-image_15966725.png"
+    },
+    {
+        "id": 9,
+        "name": "French Fries",
+        "price": "$9.31",
+        "image": "https://static.vecteezy.com/system/resources/previews/030/809/563/non_2x/french-fries-no-background-free-png.png"
+    },
+    {
+        "id": 10,
+        "name": "Samosa",
+        "price": "$20.31",
+        "image": "https://png.pngtree.com/png-clipart/20240810/original/pngtree-best-fast-food-samosa-png-image_15743218.png"
+    }   
+]
